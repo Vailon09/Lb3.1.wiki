@@ -9,4 +9,4 @@
 Скрин с большим результатом
 ***
 ![](https://user-images.githubusercontent.com/53194079/78450989-4ba72b80-768b-11ea-8d73-e162a53b009d.png)
-# [Домино](https://github.com/Vailon09/lb4/wiki/Game)
+# [Домино](https://github.com/Vailon09/Lb3.1/wiki/Game)
